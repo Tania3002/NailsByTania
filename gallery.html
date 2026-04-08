@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Nails by Tania</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Nails by Tania</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="btn btn-book" href="booking.html">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Heading -->
+    <section class="section-space text-center">
+        <div class="container">
+            <h1 class="section-title">My Nail Gallery</h1>
+            <p class="section-subtitle">
+                Explore different nail styles and creative designs.
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="pb-4">
+        <div class="container text-center">
+            <button class="btn btn-book m-2 filter-btn active-filter" data-filter="all">All</button>
+            <button class="btn btn-outline-dark m-2 filter-btn" data-filter="acrylic">Acrylic</button>
+            <button class="btn btn-outline-dark m-2 filter-btn" data-filter="gel">Gel</button>
+            <button class="btn btn-outline-dark m-2 filter-btn" data-filter="art">Nail Art</button>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="pb-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-sm-6 col-lg-4 gallery-item" data-category="acrylic">
+                    <div class="gallery-card">
+                        <img src="images/gallery1.jpg" alt="Pink acrylic nails" class="gallery-page-img">
+                        <div class="gallery-info">
+                            <h5>Pink Acrylic Set</h5>
+                            <p>Elegant acrylic nails with glossy finish.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 gallery-item" data-category="gel">
+                    <div class="gallery-card">
+                        <img src="images/gallery2.jpg" alt="Glossy gel nails" class="gallery-page-img">
+                        <div class="gallery-info">
+                            <h5>Glossy Gel Nails</h5>
+                            <p>Smooth and natural gel nail design.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 gallery-item" data-category="art">
+                    <div class="gallery-card">
+                        <img src="images/gallery3.jpg" alt="Creative nail art" class="gallery-page-img">
+                        <div class="gallery-info">
+                            <h5>Creative Nail Art</h5>
+                            <p>Custom art with stylish details.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 gallery-item" data-category="acrylic">
+                    <div class="gallery-card">
+                        <img src="images/gallery4.jpg" alt="French acrylic nails" class="gallery-page-img">
+                        <div class="gallery-info">
+                            <h5>French Acrylic Nails</h5>
+                            <p>Classic French style with a modern look.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 gallery-item" data-category="gel">
+                    <div class="gallery-card">
+                        <img src="images/gallery5.jpg" alt="Soft nude gel nails" class="gallery-page-img">
+                        <div class="gallery-info">
+                            <h5>Nude Gel Nails</h5>
+                            <p>Soft and classy nude finish for everyday beauty.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 gallery-item" data-category="art">
+                    <div class="gallery-card">
+                        <img src="images/gallery6.jpg" alt="Floral nail art design" class="gallery-page-img">
+                        <div class="gallery-info">
+                            <h5>Floral Nail Art</h5>
+                            <p>Beautiful floral design for special occasions.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-space text-center">
+        <div class="container">
+            <div class="cta-box">
+                <h2 class="mb-3">Love These Designs?</h2>
+                <p class="mb-4">Book your appointment and get your favorite nail style today.</p>
+                <a href="booking.html" class="btn btn-book btn-lg">Book Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container text-center">
+            <p class="mb-1">© 2026 Tania Kaur | Nails by Tania</p>
+            <p class="mb-0">Montréal, Canada | Instagram: @nailsbytania</p>
+        </div>
+    </footer>
+
+    <!-- Back To Top -->
+    <button id="backToTop" title="Go to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
